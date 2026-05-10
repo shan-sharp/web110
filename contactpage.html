@@ -1,0 +1,180 @@
+<!--Shan Sharp, Page 3 of Web 110 Final, 5/5/26-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Contact Us - Triathlon Beginners</title>
+    
+ <style>
+    /* Shan Sharp - Start of embedded css, basically used the same css from external sheet for consistency amongst the three pages */
+    * { box-sizing: border-box; }
+
+    body {
+        background-color: #c2bebe; 
+        margin: 0;
+        padding: 0;
+        font-family: 'Inter', sans-serif;
+        font-size: 1em;
+    }
+
+    #grid-wrapper {
+        display: block;
+        width: 90%;
+        margin: 2% auto;
+        background-color: #ffffff;
+        padding: 2%;
+        border-radius: 8px;
+    }
+
+    header {
+        background-color: #f4f4f4;
+        border: 1px solid #000000;
+        border-radius: .75rem;
+        padding: 3% 2%;
+        margin-bottom: 2%;
+        text-align: center;
+    }
+
+    nav ul {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        list-style-type: none;
+        padding: 0.5em 0;
+        border-bottom: 2px solid #c2bebe;
+    }
+
+    nav a { text-decoration: none; color: #000033; font-weight: bold; }
+    nav a:hover { color: #3de2e7; }
+
+    .contact-main {
+        display: grid;
+        grid-template-columns: 1fr 1fr; 
+        gap: 5%;
+        padding: 2%;
+    }
+
+
+    form, .team {
+        background-color: #f4f4f4; 
+        border: 1px solid #000000;
+        border-radius: 1em;
+        padding: 5%;
+    }
+
+    
+    label { display: block; margin-top: 1em; font-weight: bold; }
+    input[type="text"], input[type="email"], select, textarea {
+        width: 100%;
+        padding: 8px;
+        margin-top: 5px;
+        border: 1px solid #ccc;
+    }
+
+    .team img {
+        max-width: 100%;
+        height: auto;
+        border-radius: 8px;
+        margin-top: 1em;
+        box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+    }
+
+    footer {
+        background-color: #f1f1f1;
+        padding: 1em;
+        text-align: center;
+        margin-top: 5%;
+        clear: both;
+    }
+
+    @media screen and (max-width: 480px) {
+        .contact-main { grid-template-columns: 1fr; }
+        nav ul { flex-direction: column; }
+    }
+</style>
+</head>
+<!--End of Css and beginning of html for contact page-->
+<body>
+    <div id="grid-wrapper"> <header>
+        <h1>Contact Us Today</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="resources.html">Resources</a></li>
+                    <li><a href="contactpage.html">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <section class="contact">
+            
+            <form method="post" action="https://webdevbasics.net/scripts/demo.php">
+
+                <label for="fname">First name:</label>
+                <input type="text" id="fname" name="fname" required>
+
+                <label for="lname">Last name:</label>
+                <input type="text" id="lname" name="lname" required>
+
+                <label for="birthday">Date of Birth:</label>
+                <input type="date" id="birthday" name="birthday" required>
+
+                <label for="country">Country:</label>
+                <select id="country" name="country">
+                    <option value="">Choose a Country</option>
+                    <option value="US">United States</option>
+                    <option value="CA">Canada</option>
+                    <option value="GB">United Kingdom</option>
+                    </select>
+
+                <fieldset class="radio-group">
+                    <legend>Preferred Contact Method</legend>
+                    <label><input type="radio" name="contact" value="email" required> Email</label>
+                    <label><input type="radio" name="contact" value="phone"> Phone</label>
+                    <label><input type="radio" name="contact" value="text"> Text</label>
+                </fieldset>
+
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone">
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" required placeholder="name@gmail.com">
+
+                <p><strong>How can we help?</strong></p>
+                <input type="checkbox" id="question" name="gear" value="Gear">
+                <label for="question" style="display:inline;"> I have a question about what gear to purchase</label><br>
+                
+                <input type="checkbox" id="training" name="training" value="Train">
+                <label for="training" style="display:inline;"> I have question about training</label><br>
+                
+                <input type="checkbox" id="find" name="find" value="find">
+                <label for="find" style="display:inline;"> I have a question about how to pick my first race</label><br>
+
+                <label for="comments">Enter questions or comments:</label>
+                <textarea id="comments" name="comments" rows="4"></textarea>
+
+                <br>
+                <input type="submit" value="Submit Form">
+                <input type="reset" value="Reset Form">
+            </form>
+            </section>
+
+            <section class="team">
+                <h2>Meet the Team</h2>
+                <p>
+                    Training for a triathlon is a journey best shared. Founded by Shan and Tasia, this platform was born out of our own experiences navigating the world of multi-sport racing. While we have a background in distance running and sprint-length triathlons, we remember exactly how overwhelming it felt to be 'the new athlete' on the block. Our mission is to provide a comprehensive, one-stop resource for beginner triathletes to find the tools, advice, and encouragement they need to reach their first finish line.
+                </p>
+                <img src="tasiashan1.jpg" alt="Shan and Tasia finished a recent 5k">
+                <img src="tasiashan2.jpg" alt="Photo of Tasia and Shan before completing a 5k with coworkers">
+            </section>
+        </main>
+
+        <footer>
+            <p>Questions? <a href="mailto:beginnertriathletes@gmail.com">Email us at beginnertriathletes@gmail.com</a></p>
+            <p>&copy; 2026 Triathlon Beginners Guide</p>
+        </footer>
+    </div>
+</body>
+</html>
